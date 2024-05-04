@@ -7,26 +7,70 @@
 ### Escenarios de prueba
 
 
-Escenario | Resultado esperado |
--- | -- | 
-Tratar de iniciar sesión con credenciales vacías | Se deben mostrar texto "Please fill out the form to sign in." Se debe cambiar el texto de del botón a "Retry" | 
-Tratar de iniciar sesión con email con formato invádido, y contraseña en formato válido | Se deben mostrar texto "Please fill out the form to sign in."  Se debe cambiar el texto de del botón a "Retry"
-Tratar de iniciar sesión con email con formato vádido, y contraseña en formato válido, pero usuario no registrado | Se deben mostrar texto "There is no user with that email address"  Se debe cambiar el texto de del botón a "Retry"
-Tratar de iniciar sesión con email registrado, y contraseña inválida | Se deben mostrar texto "Your password is incorrect"  Se debe cambiar el texto de del botón a "Retry"
-
-
+Escenario | Resultado esperado | Pasos
+-- | -- | -- | 
+Tratar de iniciar sesión con credenciales vacías | Se deben mostrar texto "Please fill out the form to sign in." Se debe cambiar el texto de del botón a "Retry" | 1. Ingresar a la url de Ghost
+ | | | 2. Ingresar un Email y un password vacio
+ | | | 3. Presionar el botón Sign in
+ | | | 4. Validar que se muestre el mensaje "Please fill out the form to sign in."
+Tratar de iniciar sesión con email con formato invádido, y contraseña en formato válido| Se deben mostrar texto "Please fill out the form to sign in."  Se debe cambiar el texto de del botón a "Retry"| 1. Ingresar a la url de Ghost
+ | | | 2. Ingresar un Email con un formato invalido y password correcto
+ | | | 3. Presionar el botón Sign in
+ | | | 4. Validar que se muestre el mensaje "Please fill out the form to sign in."
+Tratar de iniciar sesión con email con formato vádido, y contraseña en formato válido, pero usuario no registrado | Se deben mostrar texto "There is no user with that email address"  Se debe cambiar el texto de del botón a "Retry"| 1. Ingresar a la url de Ghost
+ | | | 2. Ingresar un Email con un formato valido no registrado y password correcto
+ | | | 3. Presionar el botón Sign in
+ | | | 4. Validar que se muestre el mensaje "There is no user with that email address"
+Tratar de iniciar sesión con email registrado, y contraseña inválida | Se deben mostrar texto "Your password is incorrect"  Se debe cambiar el texto de del botón a "Retry"| 1. Ingresar a la url de Ghost
+ | | | 2. Ingresar un Email valido y un password incorrecto
+ | | | 3. Presionar el botón Sign in
+ | | | 4. Validar que se muestre el mensaje "Your password is incorrect"
 
 
 ## 2. Crear Post
 **Descripción**: El usuario puede agregar un post a su catálogo de posts. Entre los elementos de un post están su título, su contenido en diferentes formatos (imágenes, videos), tags asociados y su autor entre otros.
 
 ### Escenarios de prueba
-Escenario | Resultado esperado |
--- | -- |
-Crear un post con título vacío | Se debe crear un post con título de página "untitled" |
-Crear un post con título valido | Se debe crear un post con título de página valido|  
-Crear un post con url | Se debe visualizar en la configuración del post la url nueva asignada |
-Crear un post con tag | Se debe visualizar el tag en la configuración de los tags asignados al post | 
+Escenario | Resultado esperado | Pasos
+-- | -- |-- |
+Crear un post con título vacío | Se debe crear un post con título de página "untitled" | 1. Ingresar a la url de Ghost
+ | | | 2. Ingresar un Email registrado y password correcto
+ | | | 3. Presionar el botón Sign in 
+ | | | 4. Navegar a la seccion posts
+ | | | 5. Dar click en el botón New Post 
+ | | | 6. Ingresar contenido 
+ | | | 7. Volver a la sección posts
+ | | | 8. Validar que el primer post de la lista tenga como título "Untitled"
+Crear un post con título valido | Se debe crear un post con título de página valido| 1. Ingresar a la url de Ghost
+ | | | 2. Ingresar un Email registrado y password correcto
+ | | | 3. Presionar el botón Sign in 
+ | | | 4. Navegar a la seccion posts
+ | | | 5. Dar click en el botón New Post 
+ | | | 6. Ingresar el título "Normal Title"
+ | | | 7. Volver a la sección posts
+ | | | 8. Validar que el primer post de la lista tenga como título "Normal Title"  
+Crear un post con url | Se debe visualizar en la configuración del post la url nueva asignada | 1. Ingresar a la url de Ghost
+ | | | 2. Ingresar un Email registrado y password correcto
+ | | | 3. Presionar el botón Sign in 
+ | | | 4. Navegar a la seccion posts
+ | | | 5. Dar click en el botón New Post 
+ | | | 6. Ingresar el título "Normal Title"
+ | | | 7. Dar click en el botón Settings
+ | | | 8. Cambiar la url por "url-new-post"
+ | | | 9. Publicar el post
+ | | | 10. Navegar a la url BasePath/url-new-post
+ | | | 11. Validar que la pagina tenga el título "Normal Title"
+Crear un post con tag | Se debe visualizar el tag en la configuración de los tags asignados al post | 1. Ingresar a la url de Ghost
+ | | | 2. Ingresar un Email registrado y password correcto
+ | | | 3. Presionar el botón Sign in 
+ | | | 4. Navegar a la seccion posts
+ | | | 5. Dar click en el botón New Post 
+ | | | 6. Ingresar el título "Normal Title"
+ | | | 7. Dar click en el botón Settings
+ | | | 8. Ingresar un nuevo tag "news"
+ | | | 9. Publicar el post
+ | | | 10. Navegar al post publicado
+ | | | 11. Validar que el tag "news" este presente
 
 ## 3. Crear Página
 **Descripción**: Permite al usuario crear páginas web con contenido estático o de larga duración, como páginas de información, acerca de nosotros, contacto, entre otras. A diferencia de las publicaciones de blog, estas páginas suelen ser accesibles desde menús y no aparecen en el flujo cronológico de contenido. Ghost proporciona una interfaz intuitiva para crearlas y editarlas, y ofrece flexibilidad para personalizar su diseño y estructura.
