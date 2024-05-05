@@ -113,12 +113,52 @@ Crear página con título valido | Debe aparecer en la lista de páginas la pág
 ## 4. Modificar Post
 **Descripción**: Permite al usuario modificar un post cambiando los valores de los elementos mencionados en la funcionalidad de crear post.   
 ### Escenarios de prueba
-Escenario | Resultado esperado |
--- | -- | 
-Modificar autor (eliminarlo) después de crear un post| Debe aparecer un error que indica que no se puede modificar el post:At least one author is required.|
-Modificar el título de un post después de ser creado| El titulo de la página debe actualizarse al nuevo título del post|
-Modificar la url del post después de ser creado | Se debe modificar la url asignada al post en la zona de configuración|
-Modificar post con título largo después de ser creado | Debe aparecer error al dar clic en publicar: Validation failed: Title cannot be longer than 255 characters.|
+Escenario | Resultado esperado  | Pasos
+-- | -- |  -- | 
+Modificar autor (eliminarlo) después de crear un post| Debe aparecer un error que indica que no se puede modificar el post:At least one author is required.|1. Ingresar a la url de Ghost
+ | | | 2. Ingresar un Email registrado y password correcto
+ | | | 3. Presionar el botón Sign in 
+ | | | 4. Navegar a la seccion posts
+ | | | 5. Dar click en el botón New Post 
+ | | | 6. Ingresar el título "Normal Title"
+ | | | 7. Regresar a la sección posts
+ | | | 8. Seleccionar el ultimo post creado
+ | | | 9. Dar click en el botón Settings
+ | | | 10. Eliminar el autor
+ | | | 11. Validar que se muestre el mensaje de error "At least one author is required"
+Modificar el título de un post después de ser creado| El titulo de la página debe actualizarse al nuevo título del post|1. Ingresar a la url de Ghost
+ | | | 2. Ingresar un Email registrado y password correcto
+ | | | 3. Presionar el botón Sign in 
+ | | | 4. Navegar a la seccion posts
+ | | | 5. Dar click en el botón New Post 
+ | | | 6. Ingresar el título "Normal Title"
+ | | | 7. Regresar a la sección posts
+ | | | 8. Seleccionar el ultimo post creado
+ | | | 9. Cambiar el título a "New Title"
+ | | | 10. Publicar el post
+ | | | 11. Navegar al nuevo post
+ | | | 12.  Validar que se muestre el título "New Title"
+Modificar la url del post después de ser creado | Se debe modificar la url asignada al post en la zona de configuración|1. Ingresar a la url de Ghost
+ | | | 2. Ingresar un Email registrado y password correcto
+ | | | 3. Presionar el botón Sign in 
+ | | | 4. Navegar a la seccion posts
+ | | | 5. Dar click en el botón New Post 
+ | | | 6. Ingresar el título "Normal Title"
+ | | | 7. Regresar a la sección posts
+ | | | 8. Seleccionar el ultimo post creado
+ | | | 9. Cambiar la url
+ | | | 10. Navegar a la url creada
+ | | | 11.  Validar que se muestre correctamente el post
+Modificar post con título largo después de ser creado | Debe aparecer error al dar clic en publicar: Validation failed: Title cannot be longer than 255 characters.|1. Ingresar a la url de Ghost
+ | | | 2. Ingresar un Email registrado y password correcto
+ | | | 3. Presionar el botón Sign in 
+ | | | 4. Navegar a la seccion posts
+ | | | 5. Dar click en el botón New Post 
+ | | | 6. Ingresar el título "Normal Title"
+ | | | 7. Regresar a la sección posts
+ | | | 8. Seleccionar el ultimo post creado
+ | | | 9. Cambiar el título a uno con más de 255 caracteres
+ | | | 10. Validar que se muestre el mensaje de error "Validation failed: Title cannot be longer than 255 characters"
 
 ## 5. Modificar Página
 **Descripción**: Permite a los usuarios modificar el contenido y el diseño de las páginas existentes, incluyendo texto, imágenes, enlaces y elementos multimedia. 
