@@ -75,12 +75,40 @@ Crear un post con tag | Se debe visualizar el tag en la configuración de los ta
 ## 3. Crear Página
 **Descripción**: Permite al usuario crear páginas web con contenido estático o de larga duración, como páginas de información, acerca de nosotros, contacto, entre otras. A diferencia de las publicaciones de blog, estas páginas suelen ser accesibles desde menús y no aparecen en el flujo cronológico de contenido. Ghost proporciona una interfaz intuitiva para crearlas y editarlas, y ofrece flexibilidad para personalizar su diseño y estructura.
 ### Escenarios de prueba
-Escenario | Resultado esperado |
--- | -- | 
-Crear página con fecha invalida | Debe aparecer mensaje de error: Invalid date format, must be YYYY-MM-DD|  
-Crear página sin autor | Debe aparecer mensaje de error:At least one author is required. |  
-Crear página  sin título | Debe aparece con título Untitled el titulo de la página |  
-Crear página con título valido | Debe aparecer en la lista de páginas la página creada con el título asignado|  
+Escenario | Resultado esperado  | Pasos
+-- | -- |  -- | 
+Crear página con fecha invalida | Debe aparecer mensaje de error: Invalid date format, must be YYYY-MM-DD | 1. Ingresar a la url de Ghost
+ | | | 2. Ingresar un Email registrado y password correcto
+ | | | 3. Presionar el botón Sign in 
+ | | | 4. Navegar a la seccion pages
+ | | | 5. Dar click en el botón New Page 
+ | | | 6. Dar click en el botón Settings
+ | | | 7. Ingresar una fecha con un formato diferente a YYYY-MM-DD
+ | | | 8. Validar que se muestre el mensaje de error "Invalid date format, must be YYYY-MM-DD "
+Crear página sin autor | Debe aparecer mensaje de error:At least one author is required. |   1. Ingresar a la url de Ghost
+ | | | 2. Ingresar un Email registrado y password correcto
+ | | | 3. Presionar el botón Sign in 
+ | | | 4. Navegar a la seccion pages
+ | | | 5. Dar click en el botón New Page 
+ | | | 6. Dar click en el botón Settings
+ | | | 7. Eliminar el autor que aparece por defecto
+ | | | 8. Validar que se muestre el mensaje de error "At least one author is required"
+Crear página  sin título | Debe aparece con título Untitled el titulo de la página | 1. Ingresar a la url de Ghost
+ | | | 2. Ingresar un Email registrado y password correcto
+ | | | 3. Presionar el botón Sign in 
+ | | | 4. Navegar a la seccion pages
+ | | | 5. Dar click en el botón New Page
+ | | | 6. Ingresar contenido 
+ | | | 7. Volver a la sección pages
+ | | | 8. Validar que la primer pagina de la lista tenga como título "Untitled"  
+Crear página con título valido | Debe aparecer en la lista de páginas la página creada con el título asignado| 1. Ingresar a la url de Ghost
+ | | | 2. Ingresar un Email registrado y password correcto
+ | | | 3. Presionar el botón Sign in 
+ | | | 4. Navegar a la seccion pages
+ | | | 5. Dar click en el botón New Page
+ | | | 6. Ingresar el título "Normal Title"
+ | | | 7. Volver a la sección pages
+ | | | 8. Validar que la primer pagina de la lista tenga como título "Normal Title"  
 
 ## 4. Modificar Post
 **Descripción**: Permite al usuario modificar un post cambiando los valores de los elementos mencionados en la funcionalidad de crear post.   
