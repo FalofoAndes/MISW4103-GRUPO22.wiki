@@ -15,8 +15,8 @@ Maneja señalización entre usuarios para trabajar entre plataformas de forma si
 
 Pros | Contras|
 --|--|
-Es muy rápido cuando se hace el uso de "headless", cuenta con diferentes opciones de ejecución de pruebas bastante amigables con el usuario|La curva de Aprendizaje, tomaría tiempo, pero si uno está familiarizado con JS o TS, se agilizaría el aprendizaje|
-Es flexible en todo sentido, tanto en el uso de lenguajes de programación como en las diferentes versiones con las que cuenta de navegadores|--|
-Al día de hoy se encuentran buenas fuentes de consulta, todas ellas muy completas facilitando la curva de aprendizaje|--|
+Es muy rápido cuando se hace el uso de "headless", cuenta con diferentes opciones de ejecución de pruebas bastante amigables con el usuario|La curva de aprendizaje tomaría tiempo, pero si uno está familiarizado con JS o TS, el aprendizaje se agilizaría.|
+Es flexible en todo sentido, tanto en el uso de lenguajes de programación como en las diferentes versiones con las que cuenta de navegadores| Cuando se ejecutan ciertos tests en paralelo se pueden tener errores, por lo que puede llevar a tener flaky tests. |
+Al día de hoy se encuentran buenas fuentes de consulta, todas ellas muy completas facilitando la curva de aprendizaje| Algunos resultados de las pruebas pueden variar dependiendo del navegador que se use. |
 Es flexible a la hora de implementar los patrones POM o "Given-When-Then"|--|
 ||
