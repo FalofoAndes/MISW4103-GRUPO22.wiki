@@ -163,9 +163,47 @@ Modificar post con título largo después de ser creado | Debe aparecer error al
 ## 5. Modificar Página
 **Descripción**: Permite a los usuarios modificar el contenido y el diseño de las páginas existentes, incluyendo texto, imágenes, enlaces y elementos multimedia. 
 ### Escenarios de prueba
-Escenario | Resultado esperado |
--- | -- |
-Modificar titulo de la pagina | Se debe modificar titulo de la pagina en la url
-Modificar la url de la pagina | Se modifica la url publica
-Modificar pagina con titulo largo | Al dar clic en update aparece el error
-Modificar autor (eliminarlo) | Debe aparecer error en la parte superior
+Escenario | Resultado esperado  | Pasos
+-- | -- | -- |
+Modificar título de la pagina | Se debe modificar título de la pagina |1. Ingresar a la url de Ghost
+ | | | 2. Ingresar un Email registrado y password correcto
+ | | | 3. Presionar el botón Sign in 
+ | | | 4. Navegar a la seccion pages
+ | | | 5. Dar click en el botón New Page
+ | | | 6. Ingresar el título "Normal Title"
+ | | | 7. Regresar a la sección pages
+ | | | 8. Seleccionar la ultima pagina creada
+ | | | 9. Cambiar el título a "New Title"
+ | | | 10. Publicar la pagina
+ | | | 11. Navegar a la nueva pagina
+ | | | 12.  Validar que se muestre el título "New Title"
+Modificar la url de la pagina| Se debe modificar la url asignada a la pagina en la zona de configuración|1. Ingresar a la url de Ghost
+ | | | 2. Ingresar un Email registrado y password correcto
+ | | | 3. Presionar el botón Sign in 
+ | | | 4. Navegar a la seccion pages
+ | | | 5. Dar click en el botón New Page
+ | | | 6. Ingresar el título "Normal Title"
+ | | | 7. Regresar a la sección pages
+ | | | 8. Seleccionar la ultima pagina creada
+ | | | 9. Cambiar la url
+ | | | 10. Navegar a la url creada
+ | | | 11.  Validar que se muestre correctamente la pagina
+Modificar pagina con titulo largo | Debe aparecer error al dar clic en publicar: Validation failed: Title cannot be longer than 255 characters.|1. Ingresar a la url de Ghost
+ | | | 2. Ingresar un Email registrado y password correcto
+ | | | 3. Presionar el botón Sign in 
+ | | | 4. Navegar a la seccion pages
+ | | | 5. Dar click en el botón New Page
+ | | | 6. Ingresar el título "Normal Title"
+ | | | 7. Regresar a la sección pages
+ | | | 8. Seleccionar la ultima pagina creada
+ | | | 9. Cambiar el título a uno con más de 255 caracteres
+ | | | 10. Validar que se muestre el mensaje de error "Validation failed: Title cannot be longer than 255 characters"
+Modificar autor (eliminarlo) | Debe aparecer error en la parte superior|1. Ingresar a la url de Ghost
+ | | | 2. Ingresar un Email registrado y password correcto
+ | | | 3. Presionar el botón Sign in 
+ | | | 4. Navegar a la seccion pages
+ | | | 5. Dar click en el botón New Page
+ | | | 6. Ingresar el título "Normal Title"
+ | | | 7. Regresar a la sección pagesla ultima pagina creado
+ | | | 9. Cambiar el título a uno con más de 255 caracteres
+ | | | 10. Validar que se muestre el mensaje de error "Validation failed: Title cannot be longer than 255 characters"
