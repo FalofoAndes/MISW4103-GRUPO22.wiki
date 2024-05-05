@@ -11,4 +11,8 @@ Es multiplataforma||
 Maneja señalización entre usuarios para trabajar entre plataformas de forma sincronizada ||
 ||
 
+## Playwright
+
+Pros | Contras|
+--|--|
 
