@@ -8,3 +8,7 @@ En esta wiki encontraras las entregas de la asignatura Pruebas Automatizadas de 
 
 * [Resemble.js - Pros y contras](Pros-y-contras-Resemble.js)
 * [BackstopJS - Pros y contras](Pros-y-contras-BackstopJS)
+
+## Semana 7 - Generación de datos para pruebas E2E
+
+* [Estrategias de generación de datos para pruebas E2E](Estrategias-de-generación-de-datos-para-pruebas-E2E)
