@@ -53,3 +53,56 @@ En el siguiente ejemplo se hace uso de faker para la generación de datos aleato
 
 
 
+# Herramienta playwright
+## Estrategias de generación de datos Apriori:
+
+Se generaron datos previamente establecidos en un archivo JSON llamado `data-apriori.json`. 
+
+Se pusieron datos que se usan en los diferentes escenarios, tales como string vacío, campo de email, string con caracteres especiales, string con 256 carácteres, entre otros. Los datos que se tienen son: 
+
+- validEmail
+- validPassword
+- emptyString
+- oneSpaceString
+- randomStringNoSpaces
+- randomEmailString
+- randomString
+- stringSpecialChar
+- string100
+- string256
+- string500
+- randomLongString
+- randomHugeString
+- emojiString
+
+En el código de los escenaros, se carga el JSON, y se accede a las propiedades según se corresponda. 
+
+## Estrategia de generación de datos Online 
+### Estrategia de generación de datos semi aleatoria
+Se hizo uso de la librería Faker con una semilla base para la generación aleatoria durante la ejecución de las pruebas. Esto hace que en cada ejecución se tengan los mismos datos base, pero generados de forma automática.  
+Se realiza la instalación con npm install.
+
+![image](https://github.com/FalofoAndes/MISW4103-GRUPO22/assets/157659620/bf636ecd-7d26-4efa-8a8f-66809bb2c5df)
+
+Se importa la librería faker en el archivo javascript referente a los steps de las pruebas.  
+
+![image](https://github.com/FalofoAndes/MISW4103-GRUPO22/assets/158386711/54d0526d-0678-4510-8f29-c7e27b580868)
+
+Se establece la semilla: 
+
+![image](https://github.com/FalofoAndes/MISW4103-GRUPO22/assets/158386711/4e720cd2-0a0a-4bed-bb4c-52bca56e2fac)
+ 
+### Estrategia de generación de datos aleatorios:
+
+Se hace uso de la librería faker para la generación aleatoria durante la ejecución de las pruebas e2e.  
+Se realiza la instalación con npm install.
+
+![image](https://github.com/FalofoAndes/MISW4103-GRUPO22/assets/157659620/bf636ecd-7d26-4efa-8a8f-66809bb2c5df)
+
+Se importa la librería faker en el archivo javascript referente a los steps de las pruebas.  
+
+![image](https://github.com/FalofoAndes/MISW4103-GRUPO22/assets/158386711/54d0526d-0678-4510-8f29-c7e27b580868)
+
+En el siguiente ejemplo se hace uso de faker para la generación de datos aleatorios en los campos email y password, para los escenarios de la feature Login.
+
+![image](https://github.com/FalofoAndes/MISW4103-GRUPO22/assets/158386711/a6c3c13e-8178-4a4c-a590-a1c77cb60fff)
