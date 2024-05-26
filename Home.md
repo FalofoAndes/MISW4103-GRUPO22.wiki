@@ -17,4 +17,7 @@ En esta wiki encontraras las entregas de la asignatura Pruebas Automatizadas de 
 ### Inventario de Pruebas
 * https://github.com/FalofoAndes/MISW4103-GRUPO22/blob/main/inventario-pruebas-exploratorias%20W8.xlsx
 
+### Ventajas y desventajas de las Herramientas utilizadas
+
+
 
