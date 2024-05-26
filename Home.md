@@ -17,7 +17,15 @@ En esta wiki encontraras las entregas de la asignatura Pruebas Automatizadas de 
 ### Inventario de Pruebas
 * https://github.com/FalofoAndes/MISW4103-GRUPO22/blob/main/inventario-pruebas-exploratorias%20W8.xlsx
 
-### Ventajas y desventajas de las Herramientas utilizadas
+### Estrategia de Pruebas
+* https://uniandes-my.sharepoint.com/:w:/g/personal/ja_reyesr1_uniandes_edu_co/Ed0YHaBZAJhFgiZuaUXFtjwBREhgbKenLRly8xFreRSVQw?e=CVKNu8
+
+
+
+### Video Week8
+* https://uniandes-my.sharepoint.com/:v:/g/personal/c_riosp_uniandes_edu_co/ESLXY9okcE9AsPt7QkFAMM8Bmyw3v6Cect6VRPcFX6JOrw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7ciVib
+
+
 
 
 
