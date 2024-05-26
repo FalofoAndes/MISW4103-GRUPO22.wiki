@@ -14,4 +14,7 @@ En esta wiki encontraras las entregas de la asignatura Pruebas Automatizadas de 
 * [Estrategias de generación de datos para pruebas E2E](Estrategias-de-generación-de-datos-para-pruebas-E2E)
 
 ## Semana 8 - Versión final de la estrategia de pruebas
+### Inventario de Pruebas
+* https://github.com/FalofoAndes/MISW4103-GRUPO22/blob/main/inventario-pruebas-exploratorias%20W8.xlsx
+
 
