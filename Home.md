@@ -18,7 +18,7 @@ En esta wiki encontraras las entregas de la asignatura Pruebas Automatizadas de 
 * https://github.com/FalofoAndes/MISW4103-GRUPO22/blob/main/inventario-pruebas-exploratorias%20W8.xlsx
 
 ### Estrategia de Pruebas
-* https://uniandes-my.sharepoint.com/:w:/g/personal/ja_reyesr1_uniandes_edu_co/Ed0YHaBZAJhFgiZuaUXFtjwBREhgbKenLRly8xFreRSVQw?e=CVKNu8
+* https://uniandes-my.sharepoint.com/:b:/g/personal/ja_reyesr1_uniandes_edu_co/EZhZ0UNKaE5LpehBvtFRwhcBPp8Pmecz2PUPrTzjXNPH_A?e=QXXOTk
 
 
 
