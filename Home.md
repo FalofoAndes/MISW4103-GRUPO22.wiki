@@ -12,3 +12,6 @@ En esta wiki encontraras las entregas de la asignatura Pruebas Automatizadas de 
 ## Semana 7 - Generación de datos para pruebas E2E
 
 * [Estrategias de generación de datos para pruebas E2E](Estrategias-de-generación-de-datos-para-pruebas-E2E)
+
+## Semana 8 - Versión final de la estrategia de pruebas
+
